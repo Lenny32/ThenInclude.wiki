@@ -1,6 +1,10 @@
 Welcome to the ThenInclude wiki!
 
 `
+
+namespace Including
+{
+
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -8,8 +12,7 @@ using System.Data.Entity;
 using System.Linq;
 using System.Text;
 
-namespace Including
-{
+
     public class User
     {
         public User()
